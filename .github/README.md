@@ -496,7 +496,7 @@ If you find this repo useful, you might want to see the work of these people as 
 - `kstats` `[N/A]` [🔗](https://github.com/oowl/kstats) - a system monitor plasmoid
 - `plasma6-applets-appgrid` `[AUR]` [🔗](https://github.com/xarbit/plasma6-applet-appgrid) - a modern alternative to Kickoff and Kicker app launchers
 - `kiri` `[N/A]` - [🔗](https://github.com/SeniorMatt/kiri) - scrollable tiling KWin script in the style of niri
-- `PlasmaPods` `[N/A] `🤖` - [🔗](https://github.com/Lucenx9/PlasmaPods) - manage Apple AirPods in Plasma.
+- `PlasmaPods` `[N/A]` `[🤖]`  - [🔗](https://github.com/Lucenx9/PlasmaPods) - manage Apple AirPods in Plasma.
 
 #### Misc
 
