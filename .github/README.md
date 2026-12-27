@@ -508,4 +508,5 @@ If you find this repo useful, you might want to see the work of these people as 
 - `kde-thumbnailer-apk` `[AUR]` [🔗](https://github.com/z3ntu/kde-thumbnailer-apk) — you got it right; Android's `.apk` thumbnails
 - `vibe-typer` `[N/A]` [🔗](https://vibetyper.com/voice-typing-linux) - AI voice typing: hold a hotkey, speak, and clean text is typed into any app. Native Wayland and X11, AppImage, free plan
 - `tomoyo-launcher` `[N/A]` `[🤖]` [🔗](https://github.com/q871958549/Tomoyo) - ultra-low-memory native Rust desktop launcher for KDE Plasma Wayland/X11 (KWin & KGlobalAccel integration) with file search, clipboard manager, offline OCR, and WASM/STDIO plugins
+- `pinguin` `[N/A]` `[🤖]` [🔗](https://github.com/Rbg4445/linux-pin-tpm) - experimental PIN login for the Plasma lock screen and sudo, checked by the TPM 2.0 chip; the password keeps working
 
