@@ -498,7 +498,7 @@ If you find this repo useful, you might want to see the work of these people as 
 - `plasma6-applets-appgrid` `[AUR]` [🔗](https://github.com/xarbit/plasma6-applet-appgrid) - a modern alternative to Kickoff and Kicker app launchers
 - `kiri` `[N/A]` - [🔗](https://github.com/SeniorMatt/kiri) - scrollable tiling KWin script in the style of niri
 - `PlasmaPods` `[N/A]` `[🤖]`  - [🔗](https://github.com/Lucenx9/PlasmaPods) - manage Apple AirPods in Plasma.
-- `Kickoff-Tabs-for-KDE` `[N/A]` `[🤖]` - `[🤖]` [🔗](https://github.com/matem280/Kickoff-Tabs-for-KDE) - port of legacy Kickoff launcher
+- `Kickoff-Tabs-for-KDE` `[N/A]` `[🤖]` - [🔗](https://github.com/matem280/Kickoff-Tabs-for-KDE) - port of legacy Kickoff launcher
 
 #### Misc
 
