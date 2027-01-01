@@ -451,6 +451,7 @@ If you find this repo useful, you might want to see the work of these people as 
 - `jamesdsp` `[AUR]` [🔗](https://github.com/Audio4Linux/JDSP4Linux) - audio post-processing tool, like EasyEffects
 - `qbittorrent` [🔗](https://github.com/qbittorrent/qBittorrent) - you know what is this!
 - `cam_mic_tray` `[N/A]` `[🤖]` [🔗](https://github.com/6801318d8d/cam_mic_tray) - tray light, screen frame and message while any program uses the microphone or webcam or shares the screen (KWin screencasts); logs every session and can turn them off after N minutes
+- `glassisle` `[N/A]` `[🤖]` [🔗](https://github.com/KannanTechOfficial/glassisle) - dock, top bar and island for Plasma 6 on Wayland, with a window of system tools (`.deb` on the releases page)
 - `klap` [🔗](https://github.com/archcorsair/klap) - record a window, screen or region on Plasma Wayland, trim the clip and copy or save it as a silent MP4
 - `skydive-linux` `[N/A]` `[🤖]` [🔗](https://github.com/omerdeb/skydive-linux) - local voice assistant for Plasma Wayland with offline Whisper speech recognition and an MCP server
 
